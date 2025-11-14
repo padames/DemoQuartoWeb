@@ -1,0 +1,20 @@
+---
+title: "About"
+image: Profile.png
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/<your-user-name-id>/
+    - icon: github
+      text: Github
+      href: https://github.com/<your-user-name>
+    - icon: stackoveflow
+      text: Stack Overflow
+      href: https://stackoverflow.com/users/<your-id>/<your-user-name>
+---
+
+<!--  To add an icon look for its name in <HOME>/_site/site_libs/bootstrap/bootstrap-icons.css, the add it following pattern above-->
+
+Here is your project/personal information for readers to have the necessary context for yourself or your work.

@@ -1,0 +1,21 @@
+project:
+  type: website
+
+website:
+  title: "My Front Page"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/<your-user-name>
+      - icon: stack-overflow
+        href: https://stackoverflow.com/users/<your-id>/<your-user-name>
+      - icon: linkedin
+        href: https://www.linkedin.com/in/<your-user-name-id>/
+format:
+  html:
+    theme: lumen
+    css: styles.css
+
+editor: visual
+
